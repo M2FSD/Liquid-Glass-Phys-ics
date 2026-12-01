@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://apple.com">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Liquid Glass Physics</string>
+			<key>footerText</key>
+			<string>Adds elastic spring bounce, jelly deformation, and specular highlights to Liquid Glass views.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.yourname.liquidglassphysics</string>
+			<key>key</key>
+			<string>enablePhysics</string>
+			<key>label</key>
+			<string>Enable Liquid Glass Physics</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>macOS Traffic Lights</string>
+			<key>footerText</key>
+			<string>Supported on iPadOS 15.0 - 18.x or iOS 16.7.10 - 16.7.20 (iPhone 7, 7 Plus, 8, 8 Plus, SE 2nd Gen, and SE 3rd Gen only).
+
+WARNING: The iPadOS version is currently UNTESTED. You MUST disable any windowed multitasking apps or Stage Manager tweaks (such as Zetsu) before enabling Traffic Lights.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<false/>
+			<key>defaults</key>
+			<string>com.yourname.liquidglassphysics</string>
+			<key>key</key>
+			<string>enableTrafficLights</string>
+			<key>label</key>
+			<string>Enable Traffic Lights</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<integer>1</integer>
+			<key>defaults</key>
+			<string>com.yourname.liquidglassphysics</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>key</key>
+			<string>trafficLightVariant</string>
+			<key>label</key>
+			<string>Device Layout Profile</string>
+			<key>validTitles</key>
+			<array>
+				<string>iPhone 7 / 8 Series (iOS 16.7.10 - 16.7.20)</string>
+				<string>iPhone SE 2nd / 3rd Gen (iOS 16.7.10 - 16.7.20)</string>
+				<string>iPadOS 15 - 18 (Untested)</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>1</integer>
+				<integer>2</integer>
+				<integer>3</integer>
+			</array>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Respring to apply changes to SpringBoard.</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>respring</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Respring</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>Liquid Glass (Phys)ics</string>
+</dict>
+</plist>
