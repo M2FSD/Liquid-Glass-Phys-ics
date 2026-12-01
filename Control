@@ -1,0 +1,9 @@
+Package: com.m2fsd.liquidglassphysics
+Name: Liquid Glass (Phys)ics
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Description: Adds Liquid Glass spring physics and optional macOS traffic lights for supported iPhones and iPads.
+Maintainer: M2FSD
+Author: M2FSD
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
